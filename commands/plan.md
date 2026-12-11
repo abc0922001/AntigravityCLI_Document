@@ -55,7 +55,7 @@ Type `/plan` followed by your goal in the prompt input:
 
 To start an interactive discovery session for the current workspace context without a predefined prompt:
 
-```text
+```prompt
 /plan
 ```
 
@@ -110,6 +110,7 @@ Antigravity provides complementary planning commands and multi-agent orchestrato
 
 Explore related planning and automation documentation:
 
+*   [Build a live bouncing-ball odds game](https://antigravity.google/docs/learn/build-live-bouncing-ball-odds-game): Follow a step-by-step build guide that uses `/plan` to lock down server physics, live odds streaming, and rival bots before building, then verifies the app with `/browser`.
 *   [Implementation plan artifact](https://antigravity.google/docs/implementation-plan): Learn how to review, comment on, and approve plan artifacts.
 *   [Artifact review policies](https://antigravity.google/docs/artifact-review): Configure review behavior and auto-proceed settings.
 *   [Slash commands catalog](../guides/slash-commands.md): Explore the complete catalog of slash commands.

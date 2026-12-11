@@ -170,6 +170,7 @@ You can monitor active subagents, jump directly to subagents waiting for approva
 
 Explore related documentation and guides:
 
+*   [How AI agents work](https://antigravity.google/docs/learn/how-agents-work): Understand the agent loop, tool calling, and when to choose Teamwork, Swarm, or subagents.
 *   [Swarm (`/swarm`)](swarm.md): Coordinate named workers and a verifier on a shared message board for parallel tasks.
 *   [Boost deep reasoning (`/boost`)](boost.md): Explore on-demand deep reasoning for tough debugging and algorithmic challenges.
 *   [Subagents architecture](https://antigravity.google/docs/subagents): Learn how background subagents execute parallel workstreams.

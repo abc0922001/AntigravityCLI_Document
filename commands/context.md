@@ -16,6 +16,10 @@ To inspect your current context window usage, run the following command:
 /context
 ```
 
+Tip
+
+To keep live context window usage (for example, `ctx 25.4k/1M`) visible on the bottom prompt divider without opening `/context`, enable **Context window** under **Usage Indicators** in `/config`. Refer to [Built-in usage indicators](../guides/statusline.md#built-in-usage-indicators).
+
 ## Understand the context breakdown
 
 On wide terminals, the **Context Usage** panel renders a proportional cell grid on the left and a token summary on the right. On narrower terminals, the summary stacks above the grid so every metric remains readable.
@@ -76,6 +80,7 @@ To keep your context window lean and responsive during long sessions, consider t
 
 Explore related commands for managing conversation history and workspace state:
 
+*   **[Context windows and tokens](https://antigravity.google/docs/learn/context-and-tokens)**: understand token budgets, active working sets, and context hygiene across surfaces.
 *   **[Compact command (`/compact`)](compact.md)**: summarize earlier turns into a checkpoint to free up space in the context window.
 *   **[Side question command (`/btw`)](btw.md)**: ask background questions without adding tokens to your active trajectory.
 *   **[Resume command (`/resume`)](resume.md)**: switch between saved conversation threads.

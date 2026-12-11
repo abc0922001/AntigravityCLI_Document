@@ -39,7 +39,7 @@ To point the agent at exactly what to capture, add an instruction:
 /learn always run vitest with --pool=forks in this repo
 ```
 
-```text
+```prompt
 /learn save the database transaction retry pattern we just used as a project rule
 ```
 
@@ -78,6 +78,7 @@ The agent uses the same guidance you’d use when writing customizations by hand
 
 Explore related documentation:
 
+*   [Prompting and instructions](https://antigravity.google/docs/learn/prompting): Understand how turn prompts, rules, and skills work together in the Learn guide.
 *   [Rules](https://antigravity.google/docs/rules): Learn how rules are discovered, scoped, and activated.
 *   [Agent skills](https://antigravity.google/docs/skills): Learn the `SKILL.md` format and how skills become slash commands.
 *   [Plugins](https://antigravity.google/docs/plugins): Package rules and skills to share across projects and teams.

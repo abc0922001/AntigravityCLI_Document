@@ -54,7 +54,7 @@ A timer waits for a fixed duration and then fires once:
 
 Timers are useful for “check back in N minutes” workflows. With a `TimerCondition`, the timer is cancelled early when a matching message arrives, such as a subagent finishing, and that message itself wakes the agent, so it doesn’t wait the full duration unnecessarily.
 
-```text
+```prompt
 /schedule wait up to 5 minutes for the test subagent to report back, then check its results either way
 ```
 
@@ -82,7 +82,7 @@ You can inspect and cancel schedules from either surface:
 *   **Ask the agent**: tell the agent to list or cancel its schedules. It uses its task manager tool to show active timers and jobs and to kill the one you name.
 *   **CLI task panel**: run `/tasks` to open the Task Manager. Use the arrow keys to select a timer or recurring job, press k to kill it, press x to remove finished entries, and press Enter for details.
 
-## `/schedule` compared with Automations
+## `/schedule` compared with automations
 
 `/schedule` runs work while you’re still working in the current conversation. For unattended, recurring jobs that should keep running when no conversation is open, use [`/automation`](automation.md) to have the agent set up a background automation. For a side-by-side comparison, refer to [`/automation` compared with `/schedule`](automation.md#automation-compared-with-schedule).
 

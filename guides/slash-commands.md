@@ -1,12 +1,12 @@
 # Slash commands overview
 
-Available on: Antigravity App, Antigravity CLI, IDE extensions (VS Code, Visual Studio, Eclipse, JetBrains, Android Studio, Zed, Xcode), Antigravity IDE
+Available on: Antigravity App, Antigravity CLI, Web, IDE extensions (VS Code, Visual Studio, Eclipse, JetBrains, Android Studio, Zed, Xcode), Antigravity IDE
 
 Slash commands are shortcuts for agent workflows and tools. Type `/` in the prompt box of the **Antigravity App** or the **Antigravity CLI** to open the command menu, and keep typing to filter it.
 
-The commands below are grouped by what you want to do, and each one links to its guide. **Available on** lists where you can use it: the Antigravity App (App), the Antigravity CLI (CLI), or IDE extensions. IDE extensions means VS Code, Visual Studio, and Eclipse unless noted. The standalone Antigravity IDE has the same commands as the VS Code extension.
+The commands below are grouped by what you want to do, and each one links to its guide. **Available on** lists where you can use it: the Antigravity App (App), the Antigravity CLI (CLI), Antigravity Web (Web), or IDE extensions. IDE extensions means VS Code, Visual Studio, and Eclipse unless noted. The standalone Antigravity IDE has the same commands as the VS Code extension.
 
-For every CLI command, including utilities such as `/clear`, `/help`, and `/model`, see [CLI commands](../reference.md).
+For keyboard shortcuts, CLI launch flags, and a single-page quick reference, see the [command cheat sheet](https://antigravity.google/docs/cheatsheet). For every CLI command, including utilities such as `/clear`, `/help`, and `/model`, see [CLI commands](../reference.md).
 
 ## Plan before you build
 
@@ -33,11 +33,11 @@ Give the agent more autonomy, deeper reasoning, more agents, a browser, or a sch
 | :-- | :-- | :-- |
 | [`/goal`](../commands/goal.md) | Keeps working, without pausing for confirmation, until the goal is verified complete. | App, CLI, IDE extensions |
 | [`/boost`](../commands/boost.md) | Runs multi-agent deep reasoning on hard bugs, race conditions, and algorithms. Paid plans only. | App, CLI, IDE extensions |
-| [`/swarm`](../commands/swarm.md) | Splits a task between named agents and a verifier that coordinate on a shared message board. All plans. | App, CLI |
+| [`/swarm`](../commands/swarm.md) | Splits a task between named agents and a verifier that coordinate on a shared message board. All plans. | App, CLI, Web |
 | [`/teamwork`](../commands/teamwork.md) | Starts a team of agents for multi-day projects, migrations, and research. Paid plans only. | App, CLI, IDE extensions |
 | [`/run-workflow`](../commands/run-workflow.md) | Writes and runs a script that orchestrates many agents in parallel and sequential phases. All plans. | App, CLI |
 | [`/browser`](../commands/browser.md) | Hands UI testing, screenshots, and web checks to a browser subagent, in the App’s built-in browser or in Chrome. | App, CLI, IDE extensions |
-| [`/automation`](../commands/automation.md) | Sets up a recurring background task that you manage in the Automations tab. | App |
+| [`/automation`](../commands/automation.md) | Sets up a recurring background task that you manage in the Automations tab. | App, Web |
 | [`/schedule`](../commands/schedule.md) | Wakes the agent later in the same conversation, once or on a recurring schedule. | App, CLI, IDE extensions |
 
 To choose between `/boost`, `/swarm`, and `/teamwork`, see [Choose between Swarm, Teamwork, Boost, and subagents](../commands/swarm.md#choose-between-swarm-teamwork-boost-and-subagents).
@@ -122,6 +122,7 @@ Check your quota and credits, and see what’s new in the CLI.
 
 ## Next steps
 
+*   [Command cheat sheet](https://antigravity.google/docs/cheatsheet): One-page quick reference for keyboard shortcuts, CLI launch flags, slash commands, and customization file paths.
 *   [CLI commands](../reference.md): Every CLI slash command, keyboard shortcut, and command-line flag.
 *   [Implementation plans](https://antigravity.google/docs/implementation-plan): Review and approve the plans that `/plan` creates.
 *   [Rules](https://antigravity.google/docs/rules) and [Skills](https://antigravity.google/docs/skills): Where `/learn` saves what the agent learns.

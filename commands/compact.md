@@ -99,13 +99,15 @@ Use `/compact` alongside Antigravity’s other session and context tools dependi
 | Ask a quick tangential question without adding to history | [`/btw <question>`](btw.md) | Answers in a read-only fork so neither the question nor its tool calls enter the main conversation. |
 | Inspect current token usage by category (CLI) | [`/context`](context.md) | Opens the Context Usage grid, token breakdown, and checkpoint count without modifying history. |
 | Undo a wrong turn or failed tangent | `/rewind` (CLI) or **Revert** on an earlier prompt (App) | Rolls the conversation back to an earlier message instead of keeping failed attempts in context. |
-| Try an alternative approach in parallel | `/fork` (CLI) or **Fork** (App) | Clones the conversation up to that point into a separate session. |
+| Try an alternative approach in parallel | [`/fork`](https://antigravity.google/docs/fork?tab=cli) (CLI) or [**Fork Conversation**](https://antigravity.google/docs/fork) (App) | Clones the conversation up to that point into a separate session. |
 | Switch to a completely unrelated task | `/clear` / `/new` (CLI) or **New Conversation** (App) | Starts a fresh conversation with an empty history. |
 
 ## Next steps
 
+*   **[Context windows and tokens](https://antigravity.google/docs/learn/context-and-tokens)**: learn how tokens work, why focused context outperforms dumping full repos, and when to compact.
 *   **[Context command (`/context`)](context.md)**: visualize how your conversation consumes the model’s context window in the Antigravity CLI.
 *   **[Side question command (`/btw`)](btw.md)**: ask quick questions without adding turns to your active conversation.
+*   **[Fork conversations](https://antigravity.google/docs/fork)**: branch a conversation from the latest response or an earlier turn to explore an alternative approach.
 *   **[Managing conversations](../guides/conversations.md)**: resume, fork, and organize CLI sessions.
 *   **[Slash commands overview](../guides/slash-commands.md)**: browse all cross-surface slash commands in Google Antigravity.
 *   **[CLI commands](../reference.md)**: view all CLI slash commands, keyboard shortcuts, and flags.
